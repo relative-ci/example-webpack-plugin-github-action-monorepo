@@ -20,9 +20,9 @@
   },
   "homepage": "https://github.com/relative-ci/example-react-webpack#readme",
   "devDependencies": {
-    "@babel/core": "8.1.4",
-    "@babel/preset-env": "8.1.4",
-    "@babel/preset-react": "8.0.1",
+    "@babel/core": "8.1.5",
+    "@babel/preset-env": "8.1.5",
+    "@babel/preset-react": "8.1.5",
     "@relative-ci/agent": "4.3.1",
     "@svgr/webpack": "8.1.0",
     "autoprefixer": "10.7.1",
